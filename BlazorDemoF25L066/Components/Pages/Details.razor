@@ -1,0 +1,13 @@
+﻿@page "/details/{Id:int}"
+
+<h3>Details</h3>
+
+<p>@Id</p>
+
+<div>
+    <h3>@product.Name</h3>
+    <p>@product.Description</p>
+    <p>Price : @product.Price</p>
+    <p>Stock : @product.Stock</p>
+    <img src="@product.ImageUrl" alt="Alternate Text" />
+</div>
